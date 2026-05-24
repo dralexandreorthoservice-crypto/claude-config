@@ -10,3 +10,16 @@ Esta pasta contém a configuração local do [Claude Code](https://claude.ai/cod
 | `memory/` | Memórias persistentes entre sessões |
 | `backups/` | Backups automáticos de configuração |
 | `sessions/` | Histórico de sessões |
+
+## Comandos úteis
+
+```bash
+# Iniciar o Claude Code
+claude
+
+# Ver sessões recentes
+claude --resume
+
+# Limpar memória de um projeto
+claude /memory clear
+```
